@@ -16,7 +16,7 @@ An iPhone-friendly web app that prepares one Nepali speaker for the Goethe-Zerti
 
 ## Put it online (free plans)
 
-1. **GitHub:** create a new **private** repository and push this folder to it.
+1. **GitHub:** the code is at https://github.com/Syodeyz/b1-yatra (public). Never commit the access codes.
 2. **Cloudflare:** open *Workers & Pages*, choose to create a Worker by importing a Git repository, and pick this one. Keep the name `b1-yatra` and the deploy command `npx wrangler deploy`. The first deploy creates the database.
 3. **Access codes:** in the new Worker, open *Settings*, then *Variables and Secrets*, and add two secrets. Make each at least 12 random letters and digits, and make them different.
    - `LEARNER_CODE`: she types this once in the app, under मेरो
