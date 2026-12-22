@@ -7,12 +7,12 @@ An iPhone-friendly web app that prepares one Nepali speaker for the Goethe-Zerti
 | Part | Content |
 | --- | --- |
 | Daily hour | 10 min flashcards, 20 min grammar, 30 min exam practice |
-| Vocabulary | 168 words in 12 everyday topics, with spaced repetition |
+| Vocabulary | 288 words in 12 everyday topics, with spaced repetition |
 | Grammar | 14 lessons explained in Nepali, 8 questions each |
-| Writing | 12 tasks, one template per task type, model answers, AI feedback |
-| Speaking | 9 tasks with model dialogues read aloud, recording, self-rating |
-| Reading | 8 exercises covering all 5 exam parts |
-| Listening | 5 exercises covering all 4 exam parts |
+| Writing | 18 tasks, one template per task type, model answers, AI feedback |
+| Speaking | 15 tasks with model dialogues read aloud, recording, self-rating |
+| Reading | 18 exercises covering all 5 exam parts |
+| Listening | 13 exercises covering all 4 exam parts |
 
 ## Put it online (free plans)
 
@@ -49,4 +49,4 @@ npm test
 ## Good to know
 
 - Scores are practice scores, not a prediction. AI points are an estimate, and speaking is self-rated.
-- Exam format checked against the Goethe-Institut's B1 model test and its rules of 1 September 2025. All exercises here are original, so also do the free official model test before the exam.
+- Exam format: reading 65 minutes and listening about 40 minutes with 30 items each, 60 of 100 points to pass a module. Check the current rules on goethe.de before booking, including how to repeat a module. All exercises here are original, so also do the free official model test before the exam.
