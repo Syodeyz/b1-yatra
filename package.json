@@ -1,0 +1,11 @@
+{
+  "name": "b1-yatra",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4.45.0" }
+}
